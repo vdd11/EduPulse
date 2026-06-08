@@ -1,0 +1,801 @@
+study_hours_per_week,attendance_rate,previous_grade,homework_completion,sleep_hours,internet_access,tutoring_support,extracurricular_activity,parent_education,final_grade,risk_level,passed
+13.5,71.9,75.3,70.0,6.2,Yes,No,Moderate,Bachelor,86.8,Low Risk,1
+6.8,69.0,90.7,95.6,8.6,Yes,No,Moderate,High School,78.7,Low Risk,1
+15.8,86.1,92.4,83.1,6.6,Yes,Yes,Low,Associate,95.8,Low Risk,1
+16.7,86.6,57.5,65.4,8.5,Yes,No,High,Associate,71.4,Moderate Risk,1
+2.2,97.4,71.9,62.4,7.6,Yes,No,High,Associate,82.6,Low Risk,1
+5.5,95.2,93.7,48.3,6.5,No,No,Low,Bachelor,77.0,Low Risk,1
+12.6,80.4,82.6,83.2,7.7,Yes,No,High,Graduate,76.7,Low Risk,1
+10.4,67.1,78.5,71.6,7.4,Yes,Yes,Low,Associate,87.6,Low Risk,1
+11.9,78.2,73.2,35.3,8.4,Yes,Yes,Low,Bachelor,82.9,Low Risk,1
+7.7,84.6,71.0,68.4,6.2,Yes,No,Moderate,Graduate,87.3,Low Risk,1
+16.4,79.6,79.7,61.8,7.1,No,No,Moderate,Bachelor,78.3,Low Risk,1
+15.9,75.1,72.7,100.0,6.9,Yes,No,Moderate,High School,83.4,Low Risk,1
+12.3,85.0,75.4,47.3,8.0,Yes,No,High,Graduate,77.2,Low Risk,1
+17.6,76.0,77.0,52.1,5.6,Yes,Yes,High,High School,78.6,Low Risk,1
+14.3,74.5,67.2,98.0,8.4,No,No,Low,Bachelor,81.5,Low Risk,1
+7.7,85.7,82.9,100.0,7.7,Yes,Yes,Moderate,Bachelor,98.6,Low Risk,1
+13.8,77.2,100.0,64.6,5.2,Yes,Yes,Moderate,Bachelor,93.8,Low Risk,1
+7.2,84.9,52.9,66.6,8.7,Yes,No,Moderate,High School,72.4,Moderate Risk,1
+16.4,85.3,80.2,89.1,10.0,Yes,No,High,High School,92.8,Low Risk,1
+11.8,68.3,66.1,36.1,8.4,Yes,No,Moderate,Bachelor,99.8,Low Risk,1
+11.1,76.2,83.5,44.5,9.0,Yes,Yes,Low,High School,78.2,Low Risk,1
+8.6,99.3,76.6,72.9,7.1,Yes,No,Low,Associate,81.6,Low Risk,1
+18.1,68.1,85.9,100.0,4.7,Yes,No,High,Bachelor,100.0,Low Risk,1
+11.2,56.6,91.3,70.2,4.4,Yes,No,High,Bachelor,82.4,Low Risk,1
+9.9,59.7,78.5,79.8,7.4,Yes,No,Low,High School,66.2,Moderate Risk,1
+10.2,82.3,90.7,98.4,6.2,Yes,No,Low,High School,97.5,Low Risk,1
+14.7,82.4,45.5,100.0,5.7,No,No,Moderate,Graduate,67.6,Moderate Risk,1
+13.8,80.6,96.7,67.6,6.9,Yes,Yes,Low,Associate,100.0,Low Risk,1
+14.1,96.6,80.9,77.7,7.9,No,Yes,Low,High School,85.3,Low Risk,1
+14.2,49.9,90.0,100.0,5.0,Yes,No,High,High School,78.4,Low Risk,1
+22.7,86.8,60.1,50.6,6.4,No,No,High,Associate,89.6,Low Risk,1
+10.0,100.0,65.2,96.5,9.1,Yes,Yes,High,Graduate,100.0,Low Risk,1
+9.4,68.5,77.9,59.7,5.5,Yes,Yes,Moderate,High School,87.8,Low Risk,1
+7.9,77.4,75.8,79.8,8.2,Yes,No,Moderate,High School,87.7,Low Risk,1
+15.1,73.0,79.7,73.6,6.3,Yes,No,High,Associate,80.4,Low Risk,1
+17.6,71.3,90.1,60.8,7.8,No,Yes,Moderate,High School,91.0,Low Risk,1
+11.4,78.1,53.1,60.3,8.5,Yes,No,Moderate,High School,87.5,Low Risk,1
+7.8,99.1,88.7,83.0,8.0,Yes,No,High,Graduate,95.7,Low Risk,1
+7.9,100.0,76.1,95.9,8.3,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+15.3,78.0,73.4,75.7,5.4,Yes,Yes,High,High School,92.4,Low Risk,1
+15.7,100.0,56.9,79.3,8.6,Yes,No,Low,Associate,92.0,Low Risk,1
+14.7,82.4,82.5,88.3,5.8,Yes,Yes,High,High School,93.4,Low Risk,1
+8.7,100.0,44.6,60.5,7.4,Yes,No,Moderate,High School,76.6,Low Risk,1
+13.2,80.9,84.4,91.3,7.4,Yes,No,Moderate,Bachelor,84.5,Low Risk,1
+12.6,83.6,56.6,92.7,7.7,Yes,No,High,Associate,82.4,Low Risk,1
+13.1,86.4,76.7,100.0,7.5,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+16.4,100.0,74.5,71.2,5.8,Yes,No,Moderate,Graduate,91.1,Low Risk,1
+13.1,92.2,91.2,69.8,5.1,Yes,Yes,Moderate,High School,96.6,Low Risk,1
+15.4,73.5,73.7,91.8,8.2,Yes,No,Moderate,Graduate,94.9,Low Risk,1
+12.3,93.6,67.0,92.7,7.3,Yes,No,High,Associate,95.1,Low Risk,1
+13.4,77.7,69.4,68.4,8.6,Yes,No,Moderate,High School,91.1,Low Risk,1
+15.2,76.1,92.5,70.7,6.9,Yes,No,Low,Bachelor,93.8,Low Risk,1
+4.7,92.9,83.0,87.7,5.0,Yes,No,Low,High School,69.3,Moderate Risk,1
+10.4,82.4,71.0,63.1,8.4,Yes,No,High,Bachelor,99.1,Low Risk,1
+9.6,85.3,72.9,70.6,6.5,Yes,No,High,Bachelor,80.6,Low Risk,1
+8.8,82.2,55.6,79.6,7.5,Yes,No,High,High School,74.4,Low Risk,1
+10.6,86.0,81.1,95.9,6.1,Yes,Yes,Low,Graduate,91.9,Low Risk,1
+19.5,87.1,53.1,67.1,9.3,Yes,No,Moderate,High School,83.9,Low Risk,1
+7.7,58.8,85.8,44.8,5.8,Yes,Yes,Moderate,Bachelor,92.4,Low Risk,1
+16.8,90.0,77.7,43.5,6.5,Yes,No,Moderate,High School,98.3,Low Risk,1
+3.6,70.2,100.0,55.3,7.2,Yes,Yes,Low,High School,85.6,Low Risk,1
+10.3,64.7,61.7,54.4,5.5,Yes,Yes,Moderate,Associate,73.3,Moderate Risk,1
+12.8,81.3,74.7,75.2,7.5,No,No,Low,Graduate,85.2,Low Risk,1
+14.9,83.0,99.4,56.6,9.3,Yes,Yes,Moderate,High School,100.0,Low Risk,1
+15.6,73.7,91.5,65.4,6.3,Yes,No,Low,Graduate,89.1,Low Risk,1
+16.0,92.0,66.9,64.1,7.6,Yes,No,Low,High School,88.7,Low Risk,1
+10.3,65.9,78.9,70.1,3.2,Yes,Yes,Low,Associate,73.2,Moderate Risk,1
+9.7,77.1,76.0,100.0,6.9,Yes,Yes,High,Associate,91.2,Low Risk,1
+16.3,75.0,79.7,89.9,6.6,Yes,No,Moderate,High School,92.7,Low Risk,1
+11.0,81.4,66.9,78.3,5.9,Yes,Yes,High,Graduate,90.6,Low Risk,1
+5.6,85.3,74.8,69.7,8.5,Yes,Yes,Moderate,Associate,81.6,Low Risk,1
+6.3,69.9,55.2,70.2,6.5,Yes,Yes,Moderate,Bachelor,82.4,Low Risk,1
+7.4,90.7,77.8,83.9,6.8,Yes,No,Moderate,Bachelor,80.7,Low Risk,1
+14.5,82.8,81.9,88.5,6.5,Yes,Yes,Moderate,Associate,91.4,Low Risk,1
+12.7,59.3,73.0,61.7,4.3,Yes,Yes,Moderate,Bachelor,74.7,Low Risk,1
+15.5,58.5,55.0,78.7,5.4,Yes,No,Moderate,Graduate,68.6,Moderate Risk,1
+9.9,81.9,88.9,41.4,8.3,No,No,High,Bachelor,84.2,Low Risk,1
+12.8,79.3,80.7,81.8,4.0,Yes,Yes,High,Associate,76.9,Low Risk,1
+15.1,80.8,66.6,91.7,5.9,No,Yes,Low,Bachelor,75.5,Low Risk,1
+10.5,81.7,72.4,73.0,6.4,Yes,No,Moderate,Bachelor,96.2,Low Risk,1
+14.3,84.7,56.5,100.0,9.4,Yes,No,Low,Associate,84.8,Low Risk,1
+8.7,93.4,62.7,62.1,8.1,Yes,No,Low,Bachelor,80.3,Low Risk,1
+10.2,68.7,69.0,81.9,6.2,Yes,No,Moderate,Associate,71.0,Moderate Risk,1
+10.1,67.9,92.0,77.4,8.8,No,Yes,Moderate,Bachelor,94.0,Low Risk,1
+6.0,68.9,67.7,76.2,6.0,Yes,No,Moderate,Graduate,84.9,Low Risk,1
+14.4,85.5,84.3,75.9,8.4,No,No,Low,Graduate,93.3,Low Risk,1
+9.7,96.9,69.0,79.9,5.1,Yes,No,High,Bachelor,87.9,Low Risk,1
+12.1,76.8,79.2,93.3,8.5,Yes,Yes,High,Bachelor,95.4,Low Risk,1
+14.4,52.0,74.2,100.0,6.4,Yes,Yes,Moderate,Bachelor,85.0,Low Risk,1
+14.2,61.6,87.3,78.0,5.6,Yes,Yes,High,High School,77.6,Low Risk,1
+15.3,72.0,69.0,92.7,6.7,No,Yes,Low,Associate,92.1,Low Risk,1
+11.5,75.3,55.6,65.4,7.4,Yes,Yes,Moderate,High School,86.4,Low Risk,1
+9.9,77.1,58.0,91.8,6.3,Yes,No,High,High School,69.6,Moderate Risk,1
+11.6,82.5,69.1,64.3,7.8,Yes,Yes,High,Graduate,87.5,Low Risk,1
+3.6,78.3,59.8,97.6,6.2,Yes,No,High,Graduate,73.6,Moderate Risk,1
+4.8,94.6,81.3,100.0,7.9,Yes,Yes,Moderate,Associate,85.2,Low Risk,1
+5.4,73.9,69.9,75.8,7.6,Yes,Yes,High,High School,79.3,Low Risk,1
+7.0,71.7,100.0,38.5,6.9,Yes,No,Moderate,Bachelor,79.1,Low Risk,1
+14.0,87.7,53.4,68.1,6.4,Yes,No,Low,Associate,70.3,Moderate Risk,1
+7.5,63.6,78.6,100.0,7.2,Yes,No,Low,Bachelor,70.6,Moderate Risk,1
+10.1,86.7,61.3,88.0,7.8,Yes,No,Moderate,Graduate,74.1,Low Risk,1
+18.5,83.2,69.6,82.5,9.9,Yes,Yes,Moderate,Associate,97.1,Low Risk,1
+10.2,80.2,77.8,96.2,8.3,Yes,Yes,Moderate,High School,92.9,Low Risk,1
+15.7,100.0,45.8,86.7,8.4,No,No,High,High School,68.2,Moderate Risk,1
+7.3,74.5,79.1,99.9,10.0,Yes,No,Moderate,High School,96.0,Low Risk,1
+11.0,100.0,100.0,94.5,7.7,Yes,No,Moderate,Associate,100.0,Low Risk,1
+7.2,79.3,70.1,100.0,7.7,Yes,Yes,Moderate,High School,93.4,Low Risk,1
+10.3,66.7,79.4,84.5,8.0,Yes,No,Moderate,High School,83.2,Low Risk,1
+16.2,82.8,89.3,94.3,5.6,Yes,No,Moderate,High School,87.9,Low Risk,1
+3.4,69.1,73.9,72.5,6.4,Yes,Yes,Moderate,High School,77.6,Low Risk,1
+14.2,73.0,68.4,67.2,6.3,Yes,Yes,Moderate,Bachelor,75.5,Low Risk,1
+13.2,86.8,46.4,100.0,7.9,Yes,No,Moderate,High School,89.3,Low Risk,1
+9.0,88.7,84.3,81.9,6.8,Yes,No,Moderate,Graduate,84.0,Low Risk,1
+4.8,74.5,74.5,92.5,7.2,Yes,No,High,High School,86.0,Low Risk,1
+12.4,93.8,62.8,80.2,8.5,Yes,No,Low,High School,83.1,Low Risk,1
+9.4,95.9,77.6,67.4,8.2,Yes,No,Moderate,High School,97.6,Low Risk,1
+13.2,99.2,68.4,78.2,6.8,Yes,Yes,Moderate,Bachelor,85.3,Low Risk,1
+12.1,88.4,69.1,100.0,6.1,Yes,No,Low,High School,80.2,Low Risk,1
+20.0,98.4,83.9,88.0,8.6,Yes,Yes,Moderate,Associate,100.0,Low Risk,1
+10.8,59.4,58.6,47.2,8.1,Yes,No,Moderate,High School,80.8,Low Risk,1
+6.9,78.2,89.6,74.1,4.8,Yes,Yes,Moderate,Graduate,100.0,Low Risk,1
+12.9,71.6,57.8,100.0,6.6,Yes,Yes,Moderate,High School,85.8,Low Risk,1
+13.1,83.4,67.4,74.2,7.2,Yes,No,Moderate,Associate,100.0,Low Risk,1
+18.8,75.1,100.0,45.6,8.1,Yes,No,Low,Graduate,93.3,Low Risk,1
+16.2,80.0,90.7,100.0,8.3,No,No,Moderate,High School,100.0,Low Risk,1
+13.8,100.0,77.3,90.3,7.4,Yes,No,Moderate,High School,87.1,Low Risk,1
+19.3,80.0,63.8,76.7,7.8,Yes,No,Moderate,Bachelor,95.9,Low Risk,1
+6.1,87.0,69.1,71.3,7.1,Yes,No,High,High School,55.2,High Risk,0
+8.8,79.2,77.0,97.5,6.1,Yes,No,Moderate,High School,75.1,Low Risk,1
+7.4,82.9,76.5,68.2,6.6,Yes,No,Low,Associate,84.0,Low Risk,1
+10.1,82.1,74.8,98.7,7.0,Yes,No,Moderate,High School,76.2,Low Risk,1
+5.1,87.4,75.6,87.8,7.0,Yes,No,Low,Graduate,89.2,Low Risk,1
+15.2,96.0,73.2,82.4,4.4,Yes,No,Moderate,Bachelor,99.4,Low Risk,1
+10.9,100.0,57.3,80.6,6.4,Yes,Yes,Low,Bachelor,83.3,Low Risk,1
+4.6,85.7,69.3,74.9,7.1,Yes,No,Moderate,High School,69.6,Moderate Risk,1
+6.9,89.1,87.9,96.8,6.6,Yes,Yes,Moderate,Bachelor,92.5,Low Risk,1
+13.6,68.2,58.2,62.4,6.7,No,Yes,Moderate,Bachelor,64.0,Moderate Risk,1
+16.2,80.9,73.5,48.8,7.7,Yes,No,Moderate,High School,83.7,Low Risk,1
+22.0,93.3,65.3,89.1,5.5,Yes,Yes,Moderate,Graduate,100.0,Low Risk,1
+26.6,92.4,77.4,89.4,4.7,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+14.1,84.5,70.9,86.6,6.5,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+7.1,92.6,95.2,85.3,8.1,Yes,Yes,Low,High School,89.0,Low Risk,1
+1.3,87.9,82.6,72.2,9.4,Yes,No,High,High School,93.1,Low Risk,1
+13.3,96.4,58.9,92.2,8.1,Yes,Yes,Moderate,Bachelor,86.9,Low Risk,1
+7.9,85.5,84.7,77.2,4.9,Yes,No,Moderate,Bachelor,86.6,Low Risk,1
+9.9,77.7,65.9,69.2,6.7,Yes,No,Low,Associate,88.3,Low Risk,1
+8.9,86.0,68.5,72.4,7.4,Yes,Yes,Moderate,High School,95.5,Low Risk,1
+11.3,46.8,80.1,100.0,7.2,Yes,Yes,Moderate,Bachelor,85.2,Low Risk,1
+17.3,86.6,69.6,46.8,7.8,Yes,Yes,Moderate,High School,94.0,Low Risk,1
+12.8,40.0,87.6,87.0,5.7,Yes,No,Moderate,Associate,85.0,Low Risk,1
+11.2,61.3,65.9,47.8,7.1,Yes,Yes,Moderate,Bachelor,73.5,Moderate Risk,1
+6.8,87.4,68.0,76.1,7.6,Yes,No,High,High School,83.8,Low Risk,1
+3.6,87.7,67.5,70.2,8.2,Yes,Yes,High,High School,95.6,Low Risk,1
+9.6,68.1,68.6,40.5,5.9,Yes,No,Low,High School,72.1,Moderate Risk,1
+11.7,73.5,90.3,85.0,6.5,Yes,Yes,Low,Graduate,99.5,Low Risk,1
+20.8,98.4,84.2,71.2,3.2,Yes,No,Moderate,High School,99.2,Low Risk,1
+12.7,76.2,98.2,40.2,6.1,Yes,Yes,High,Bachelor,74.6,Low Risk,1
+16.9,100.0,100.0,93.1,6.3,Yes,No,High,Graduate,100.0,Low Risk,1
+9.5,82.0,62.6,100.0,5.6,Yes,No,Low,Bachelor,73.4,Moderate Risk,1
+6.1,86.9,76.9,100.0,7.2,Yes,Yes,Moderate,Associate,86.7,Low Risk,1
+7.2,100.0,60.7,84.5,6.9,Yes,No,Low,Associate,100.0,Low Risk,1
+8.4,83.6,65.9,78.8,3.8,Yes,Yes,High,Associate,75.1,Low Risk,1
+22.6,70.0,67.8,100.0,7.3,Yes,No,Moderate,Bachelor,90.4,Low Risk,1
+7.9,80.7,62.3,100.0,5.7,Yes,No,Moderate,Graduate,94.3,Low Risk,1
+16.2,81.6,62.3,98.4,7.7,No,No,Moderate,Bachelor,75.6,Low Risk,1
+7.5,65.6,74.1,61.1,5.2,Yes,Yes,Moderate,Associate,72.8,Moderate Risk,1
+16.7,78.9,60.2,81.6,7.0,No,Yes,Moderate,Associate,92.3,Low Risk,1
+13.9,73.1,86.9,85.9,6.6,No,Yes,Low,Graduate,86.8,Low Risk,1
+11.2,93.1,64.1,45.4,7.4,Yes,Yes,Moderate,High School,68.8,Moderate Risk,1
+11.8,82.4,100.0,86.4,7.2,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+8.7,78.6,70.1,100.0,6.6,Yes,No,Moderate,High School,80.5,Low Risk,1
+14.2,80.7,76.9,89.5,4.8,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+9.7,84.7,59.2,100.0,4.9,Yes,No,High,Bachelor,74.7,Low Risk,1
+5.9,89.4,98.2,81.3,6.2,Yes,No,Moderate,Associate,100.0,Low Risk,1
+5.6,70.0,90.6,76.7,7.0,Yes,Yes,Low,High School,99.7,Low Risk,1
+12.9,69.5,79.9,84.9,6.1,Yes,No,Low,Bachelor,78.3,Low Risk,1
+19.9,95.3,58.5,63.3,7.9,No,Yes,Moderate,Associate,83.8,Low Risk,1
+12.8,77.1,78.7,60.7,6.6,Yes,Yes,Moderate,Associate,91.3,Low Risk,1
+11.4,65.0,61.4,100.0,5.6,Yes,No,Low,Associate,70.3,Moderate Risk,1
+13.4,87.3,95.0,100.0,6.6,Yes,No,Low,Associate,100.0,Low Risk,1
+18.5,87.6,86.5,60.2,7.3,Yes,No,Low,Bachelor,92.8,Low Risk,1
+13.1,63.6,77.2,95.4,7.5,Yes,Yes,Moderate,High School,88.2,Low Risk,1
+9.9,84.8,44.3,76.4,9.6,Yes,No,Moderate,Associate,80.8,Low Risk,1
+17.5,90.8,63.2,84.1,6.1,Yes,Yes,Low,Graduate,94.8,Low Risk,1
+14.1,86.5,84.9,86.3,6.9,Yes,Yes,Moderate,High School,98.3,Low Risk,1
+19.7,89.6,91.8,95.9,7.6,Yes,No,Moderate,Associate,100.0,Low Risk,1
+12.9,65.1,90.4,79.5,7.0,Yes,Yes,Moderate,Bachelor,89.2,Low Risk,1
+5.9,86.0,55.3,100.0,6.3,Yes,No,Low,Graduate,79.2,Low Risk,1
+5.2,78.4,79.9,83.6,4.8,Yes,No,Moderate,Bachelor,80.9,Low Risk,1
+20.3,76.2,89.2,89.2,6.3,Yes,Yes,High,Bachelor,96.5,Low Risk,1
+20.6,92.4,54.4,63.0,5.5,No,No,Moderate,High School,78.1,Low Risk,1
+11.1,99.8,75.9,100.0,4.6,Yes,No,Low,Associate,73.2,Moderate Risk,1
+10.1,100.0,79.6,86.5,5.9,No,No,Moderate,Graduate,78.5,Low Risk,1
+19.3,97.8,72.1,90.8,5.5,Yes,No,Low,Graduate,94.6,Low Risk,1
+6.5,80.7,51.9,49.1,7.8,No,No,High,Bachelor,52.9,High Risk,0
+7.5,86.2,71.8,63.2,7.8,Yes,Yes,Low,Associate,98.4,Low Risk,1
+15.2,91.2,71.7,100.0,5.7,Yes,No,High,Associate,90.5,Low Risk,1
+10.0,83.5,74.1,83.2,6.6,Yes,No,Moderate,High School,86.2,Low Risk,1
+12.0,83.6,68.7,43.6,4.4,Yes,Yes,Moderate,Graduate,77.1,Low Risk,1
+11.2,91.9,70.2,96.7,6.3,Yes,No,High,Bachelor,88.3,Low Risk,1
+13.7,81.3,75.5,68.2,7.6,Yes,No,Low,Associate,75.1,Low Risk,1
+19.0,73.2,81.8,100.0,8.2,Yes,No,Moderate,High School,96.2,Low Risk,1
+12.5,77.0,72.0,76.4,6.0,Yes,No,Low,Associate,73.3,Moderate Risk,1
+15.2,89.6,70.7,81.7,8.5,Yes,No,High,High School,86.8,Low Risk,1
+1.7,82.0,77.2,99.2,4.9,Yes,No,Moderate,Bachelor,58.3,High Risk,0
+11.8,86.1,51.0,61.8,5.3,Yes,No,Low,Bachelor,64.3,Moderate Risk,1
+7.8,90.0,82.2,60.1,8.0,Yes,No,High,High School,95.2,Low Risk,1
+5.9,77.5,76.0,74.5,9.3,Yes,Yes,Low,Bachelor,95.0,Low Risk,1
+7.6,91.1,76.5,92.9,7.7,No,Yes,Low,Graduate,97.1,Low Risk,1
+10.3,86.5,88.5,54.0,6.9,Yes,No,Moderate,High School,97.9,Low Risk,1
+16.6,67.2,50.6,48.0,3.9,Yes,No,Moderate,Associate,75.5,Low Risk,1
+5.4,99.3,50.3,92.8,4.2,Yes,No,High,Associate,69.4,Moderate Risk,1
+12.2,76.0,79.6,67.1,7.2,Yes,Yes,Moderate,High School,78.6,Low Risk,1
+9.6,62.1,75.9,70.9,6.5,Yes,Yes,Moderate,Associate,92.5,Low Risk,1
+10.4,69.5,78.2,44.6,5.5,No,No,Moderate,Bachelor,68.6,Moderate Risk,1
+17.0,69.7,70.0,65.8,7.1,Yes,No,Low,High School,100.0,Low Risk,1
+14.7,82.6,84.6,77.9,7.2,Yes,Yes,High,High School,89.0,Low Risk,1
+18.7,78.7,88.1,94.7,8.3,Yes,No,Low,Graduate,100.0,Low Risk,1
+11.2,78.0,82.3,64.1,7.2,Yes,No,Moderate,High School,83.0,Low Risk,1
+8.5,89.4,72.6,100.0,8.7,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+10.9,86.1,48.6,65.7,7.0,Yes,Yes,Moderate,Bachelor,97.1,Low Risk,1
+13.2,85.8,86.0,65.7,6.8,Yes,No,Moderate,Bachelor,82.7,Low Risk,1
+12.9,86.9,91.9,100.0,8.5,No,No,Moderate,Bachelor,89.3,Low Risk,1
+6.6,89.4,84.4,81.8,5.6,Yes,No,Moderate,Bachelor,78.4,Low Risk,1
+12.5,56.7,64.6,68.1,10.0,Yes,Yes,High,Bachelor,72.2,Moderate Risk,1
+13.1,77.6,84.8,75.2,7.5,Yes,No,Moderate,Associate,96.7,Low Risk,1
+24.6,55.8,87.2,100.0,7.5,Yes,No,Moderate,Associate,98.5,Low Risk,1
+21.4,82.4,96.3,100.0,7.7,Yes,Yes,Low,Associate,100.0,Low Risk,1
+7.7,81.9,64.6,63.3,9.6,Yes,No,Moderate,Associate,87.0,Low Risk,1
+10.6,94.5,73.1,77.2,8.1,Yes,No,Moderate,High School,72.2,Moderate Risk,1
+4.7,96.3,85.7,79.6,4.8,Yes,No,Moderate,Associate,96.6,Low Risk,1
+9.0,84.4,76.7,60.2,9.0,Yes,Yes,Low,Associate,84.4,Low Risk,1
+13.6,76.0,61.5,77.0,6.5,Yes,No,High,High School,82.3,Low Risk,1
+18.0,87.8,81.4,78.1,7.2,Yes,Yes,High,High School,100.0,Low Risk,1
+8.4,75.7,83.5,98.5,5.2,Yes,No,High,Bachelor,97.2,Low Risk,1
+8.7,82.0,77.1,99.7,7.7,No,No,Low,Bachelor,79.9,Low Risk,1
+1.3,93.8,78.9,72.1,6.1,Yes,Yes,High,Bachelor,62.9,Moderate Risk,1
+11.2,75.3,72.6,74.1,7.1,No,Yes,Low,Bachelor,78.3,Low Risk,1
+6.7,91.7,95.2,90.0,6.6,Yes,Yes,Moderate,Graduate,100.0,Low Risk,1
+9.4,90.1,64.3,67.5,9.7,Yes,No,Low,Bachelor,76.5,Low Risk,1
+7.6,70.5,68.4,88.6,9.8,Yes,No,Moderate,High School,84.9,Low Risk,1
+11.5,93.7,76.1,76.4,7.1,Yes,No,Moderate,Graduate,89.4,Low Risk,1
+3.2,90.4,87.4,60.6,7.1,Yes,Yes,Low,High School,71.0,Moderate Risk,1
+4.7,83.2,56.5,60.8,6.5,Yes,Yes,Moderate,Bachelor,82.8,Low Risk,1
+22.6,72.9,59.0,100.0,8.5,Yes,Yes,Moderate,Bachelor,95.3,Low Risk,1
+5.6,71.7,49.5,75.2,6.5,Yes,No,High,Associate,63.3,Moderate Risk,1
+6.5,75.5,76.4,100.0,6.4,Yes,No,Moderate,Bachelor,81.9,Low Risk,1
+21.2,88.5,61.5,68.8,8.4,Yes,No,Moderate,Associate,100.0,Low Risk,1
+26.5,70.5,71.0,83.2,6.2,Yes,Yes,Low,High School,94.9,Low Risk,1
+6.1,87.3,84.6,100.0,6.9,Yes,No,High,High School,86.8,Low Risk,1
+10.2,67.1,67.7,59.0,4.8,Yes,Yes,Low,High School,68.9,Moderate Risk,1
+13.7,79.6,79.0,43.8,8.0,No,No,Moderate,High School,78.7,Low Risk,1
+20.6,83.3,72.1,100.0,9.7,Yes,No,Low,Bachelor,100.0,Low Risk,1
+7.1,100.0,84.7,63.1,8.0,Yes,No,Moderate,Associate,95.6,Low Risk,1
+10.8,65.5,82.2,77.6,9.0,Yes,No,Moderate,Associate,93.9,Low Risk,1
+15.9,99.7,67.0,67.5,5.8,Yes,Yes,Moderate,Bachelor,99.3,Low Risk,1
+14.2,83.8,73.8,82.8,7.3,Yes,No,Moderate,High School,76.8,Low Risk,1
+10.1,86.9,89.6,60.9,5.7,Yes,Yes,Moderate,High School,80.7,Low Risk,1
+11.3,83.4,81.1,74.8,6.7,Yes,No,Moderate,Bachelor,87.7,Low Risk,1
+5.1,87.3,57.8,86.1,8.1,Yes,Yes,Low,Graduate,78.1,Low Risk,1
+10.8,80.2,84.5,59.9,7.1,No,Yes,Moderate,Associate,70.8,Moderate Risk,1
+10.7,99.4,61.9,65.4,5.0,Yes,Yes,Moderate,High School,66.2,Moderate Risk,1
+13.2,76.5,94.4,71.7,5.2,No,Yes,Moderate,Bachelor,73.2,Moderate Risk,1
+9.2,95.6,89.3,52.3,5.1,Yes,No,Low,Graduate,83.6,Low Risk,1
+14.4,74.3,79.8,70.4,7.7,Yes,No,Moderate,Associate,88.2,Low Risk,1
+17.1,81.3,78.0,80.1,9.9,Yes,Yes,Moderate,High School,92.4,Low Risk,1
+12.8,69.1,73.3,70.8,8.9,Yes,No,Low,High School,83.3,Low Risk,1
+13.8,87.5,84.8,73.1,4.3,Yes,No,Low,Bachelor,83.9,Low Risk,1
+12.3,99.3,71.2,77.6,9.0,Yes,Yes,Moderate,Graduate,100.0,Low Risk,1
+12.0,81.1,79.1,66.2,8.3,No,No,Moderate,Bachelor,79.5,Low Risk,1
+8.4,79.6,87.3,90.4,4.8,Yes,No,Moderate,High School,91.2,Low Risk,1
+13.6,68.6,68.7,100.0,6.6,Yes,No,Low,Bachelor,88.1,Low Risk,1
+11.5,79.2,68.0,69.6,8.5,Yes,No,Moderate,Bachelor,73.8,Moderate Risk,1
+22.5,62.9,60.5,86.7,7.8,Yes,No,Moderate,Associate,89.0,Low Risk,1
+19.9,71.0,62.2,73.7,5.2,Yes,Yes,Moderate,Bachelor,77.5,Low Risk,1
+13.9,84.7,52.2,84.6,7.9,Yes,Yes,Moderate,Associate,87.6,Low Risk,1
+8.2,97.8,85.5,100.0,4.0,Yes,No,Moderate,Associate,84.0,Low Risk,1
+6.4,100.0,99.5,87.2,6.7,Yes,No,Low,Bachelor,99.1,Low Risk,1
+18.0,75.0,94.5,46.1,8.6,Yes,No,Moderate,Associate,81.8,Low Risk,1
+13.3,99.2,54.9,86.2,7.0,Yes,Yes,High,Graduate,91.0,Low Risk,1
+14.4,84.9,85.4,100.0,6.3,Yes,Yes,High,Associate,100.0,Low Risk,1
+3.3,80.2,94.5,74.0,8.2,Yes,Yes,Low,Associate,96.7,Low Risk,1
+16.6,87.2,70.1,95.9,8.4,Yes,Yes,Moderate,Associate,93.2,Low Risk,1
+14.3,82.7,77.3,65.6,8.8,Yes,Yes,Moderate,Bachelor,96.1,Low Risk,1
+6.4,83.3,49.9,51.3,8.2,No,No,Low,Associate,62.7,Moderate Risk,1
+9.6,77.1,79.5,80.5,8.5,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+13.3,65.2,62.2,46.4,8.0,Yes,No,Moderate,Associate,62.8,Moderate Risk,1
+12.3,63.5,78.6,73.7,7.4,Yes,No,Moderate,Associate,75.9,Low Risk,1
+10.5,89.8,55.7,100.0,7.1,Yes,Yes,High,Bachelor,100.0,Low Risk,1
+11.5,78.7,83.1,43.6,6.7,Yes,No,Moderate,High School,78.2,Low Risk,1
+10.7,74.8,89.3,55.0,5.3,Yes,Yes,Moderate,Bachelor,70.2,Moderate Risk,1
+12.8,82.1,65.8,59.4,5.7,No,No,Moderate,Associate,65.5,Moderate Risk,1
+19.4,91.5,61.2,76.9,6.6,Yes,Yes,Low,Associate,67.4,Moderate Risk,1
+0.0,84.2,48.0,71.4,7.3,Yes,No,Moderate,Bachelor,72.1,Moderate Risk,1
+10.8,74.1,72.5,100.0,9.0,Yes,No,High,Bachelor,96.6,Low Risk,1
+12.9,96.7,68.4,95.2,6.9,Yes,No,Moderate,Bachelor,86.0,Low Risk,1
+13.5,100.0,55.8,86.9,8.4,Yes,No,Low,Associate,84.7,Low Risk,1
+10.1,87.9,81.9,80.6,8.5,Yes,No,Moderate,Associate,100.0,Low Risk,1
+3.2,93.7,70.2,85.1,6.7,Yes,Yes,High,Bachelor,68.4,Moderate Risk,1
+13.6,96.9,62.0,62.5,7.8,Yes,No,High,Bachelor,73.5,Moderate Risk,1
+20.6,95.6,68.8,93.4,6.7,Yes,No,Moderate,Bachelor,97.9,Low Risk,1
+4.3,89.4,89.9,58.0,8.9,Yes,No,Moderate,Bachelor,81.7,Low Risk,1
+16.3,89.2,83.8,93.0,7.9,Yes,No,Moderate,Bachelor,98.7,Low Risk,1
+10.4,88.2,74.3,99.4,5.3,Yes,Yes,High,High School,76.2,Low Risk,1
+11.7,68.8,84.0,81.8,7.2,Yes,No,High,Bachelor,88.2,Low Risk,1
+6.7,90.4,60.9,74.8,9.3,Yes,No,High,High School,77.8,Low Risk,1
+10.3,65.7,76.4,85.2,6.7,Yes,Yes,Moderate,Associate,91.6,Low Risk,1
+18.5,72.5,77.9,26.5,7.6,Yes,Yes,Low,Bachelor,88.0,Low Risk,1
+14.9,97.6,69.9,83.4,7.8,Yes,Yes,Moderate,Associate,99.8,Low Risk,1
+20.7,92.1,81.7,76.0,5.5,Yes,No,Low,Associate,81.7,Low Risk,1
+17.9,99.8,65.9,77.1,7.7,Yes,Yes,Low,Graduate,100.0,Low Risk,1
+14.2,78.7,82.6,90.7,5.0,Yes,Yes,Moderate,Bachelor,92.0,Low Risk,1
+20.7,68.2,83.2,76.7,6.1,No,Yes,Moderate,Associate,85.3,Low Risk,1
+14.2,79.1,38.1,57.5,8.5,Yes,No,High,Graduate,84.4,Low Risk,1
+16.1,83.2,91.5,75.5,7.5,Yes,Yes,Moderate,Associate,93.9,Low Risk,1
+10.5,82.9,36.4,79.2,6.6,Yes,Yes,High,Bachelor,87.8,Low Risk,1
+12.3,95.6,68.0,80.1,7.6,Yes,No,Moderate,High School,100.0,Low Risk,1
+8.5,77.7,89.3,80.9,6.9,Yes,Yes,Moderate,High School,97.1,Low Risk,1
+16.9,86.2,71.9,96.7,7.0,Yes,No,Low,Associate,84.2,Low Risk,1
+6.1,70.1,56.9,58.5,7.9,Yes,No,Moderate,High School,50.4,High Risk,0
+15.9,87.4,61.8,81.2,6.0,Yes,No,Low,Associate,94.6,Low Risk,1
+11.0,82.0,89.3,100.0,7.1,Yes,No,Low,High School,92.8,Low Risk,1
+17.9,73.0,51.0,46.8,6.6,Yes,No,Low,Bachelor,69.1,Moderate Risk,1
+15.8,79.2,90.7,81.2,4.8,Yes,Yes,High,High School,100.0,Low Risk,1
+21.1,79.8,75.3,67.5,5.7,Yes,Yes,Moderate,High School,85.0,Low Risk,1
+15.7,78.8,60.5,71.3,9.2,Yes,Yes,High,Graduate,86.6,Low Risk,1
+4.1,100.0,68.4,61.7,7.5,Yes,Yes,High,Bachelor,87.7,Low Risk,1
+11.7,80.8,62.8,74.9,5.1,Yes,No,High,Graduate,68.9,Moderate Risk,1
+6.1,79.1,87.3,100.0,4.8,Yes,Yes,Low,Associate,86.6,Low Risk,1
+9.4,56.8,85.5,55.2,6.8,Yes,Yes,High,High School,86.7,Low Risk,1
+19.6,71.3,53.7,56.9,9.2,Yes,No,High,Bachelor,84.5,Low Risk,1
+15.2,78.8,70.8,54.6,6.7,Yes,No,High,Bachelor,93.1,Low Risk,1
+8.5,73.8,64.8,100.0,8.8,Yes,Yes,Low,High School,96.2,Low Risk,1
+6.9,98.6,92.8,69.7,7.5,Yes,Yes,Low,Graduate,96.3,Low Risk,1
+12.2,80.0,58.4,77.5,7.7,Yes,Yes,High,Bachelor,63.8,Moderate Risk,1
+5.9,97.5,96.9,70.7,5.1,Yes,Yes,Low,Bachelor,81.8,Low Risk,1
+8.6,82.7,75.6,61.0,8.3,Yes,No,Moderate,Associate,90.8,Low Risk,1
+13.6,82.4,60.9,73.8,6.5,No,No,Moderate,Bachelor,61.4,Moderate Risk,1
+17.8,80.9,67.2,100.0,8.2,Yes,No,Low,High School,89.0,Low Risk,1
+15.0,82.0,65.6,100.0,5.9,Yes,No,Low,Graduate,92.7,Low Risk,1
+0.5,100.0,59.4,62.6,7.2,Yes,No,High,Associate,84.9,Low Risk,1
+13.5,54.2,77.2,89.7,7.5,Yes,No,High,High School,75.7,Low Risk,1
+12.4,58.0,60.0,63.0,6.8,Yes,Yes,High,High School,67.2,Moderate Risk,1
+14.1,75.5,47.7,46.0,7.6,Yes,Yes,Moderate,Bachelor,78.6,Low Risk,1
+20.1,82.2,71.1,96.4,6.6,Yes,No,Low,Graduate,99.5,Low Risk,1
+1.7,90.3,52.6,98.9,6.1,Yes,No,Moderate,Graduate,77.0,Low Risk,1
+9.0,87.7,66.2,96.8,9.2,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+15.0,77.4,64.2,69.5,8.5,Yes,Yes,Low,Graduate,83.1,Low Risk,1
+4.1,94.2,64.7,75.0,5.9,Yes,Yes,Moderate,Bachelor,84.3,Low Risk,1
+19.4,94.4,100.0,91.5,7.8,No,Yes,High,Associate,100.0,Low Risk,1
+13.8,84.2,76.7,85.0,6.0,Yes,No,Moderate,Bachelor,87.6,Low Risk,1
+16.2,93.6,79.2,70.9,5.3,Yes,No,Moderate,High School,97.3,Low Risk,1
+9.1,85.3,52.9,48.9,8.4,Yes,No,Moderate,High School,75.6,Low Risk,1
+16.1,75.3,67.5,80.0,4.6,Yes,Yes,Low,Associate,92.0,Low Risk,1
+17.3,90.4,78.8,97.4,8.3,Yes,Yes,Moderate,High School,100.0,Low Risk,1
+13.2,83.3,62.7,56.4,6.6,Yes,No,Moderate,Graduate,86.2,Low Risk,1
+13.2,82.0,87.8,89.5,6.7,Yes,No,Moderate,Graduate,91.0,Low Risk,1
+13.4,99.7,60.4,84.0,7.6,No,Yes,Moderate,Associate,79.2,Low Risk,1
+7.7,52.6,72.3,91.5,7.8,Yes,Yes,High,Bachelor,92.3,Low Risk,1
+11.3,65.0,68.4,93.7,5.8,Yes,No,Low,Associate,85.1,Low Risk,1
+11.2,67.8,78.1,65.5,8.0,Yes,No,Low,High School,70.8,Moderate Risk,1
+13.9,77.6,67.7,48.9,7.2,Yes,No,Low,Associate,80.3,Low Risk,1
+17.0,78.9,72.5,68.4,5.2,Yes,No,Low,High School,60.6,Moderate Risk,1
+6.7,63.9,72.9,94.0,6.8,Yes,No,Moderate,Associate,75.1,Low Risk,1
+11.4,70.2,66.5,68.2,8.9,Yes,No,High,High School,86.7,Low Risk,1
+19.4,71.7,82.3,65.5,9.3,Yes,Yes,High,High School,92.8,Low Risk,1
+8.3,100.0,79.1,45.2,8.0,Yes,No,Moderate,High School,85.4,Low Risk,1
+7.9,100.0,74.8,100.0,5.3,Yes,No,Moderate,Graduate,65.0,Moderate Risk,1
+13.0,77.1,70.4,92.9,7.7,Yes,Yes,Low,High School,85.9,Low Risk,1
+16.2,77.6,86.4,91.9,8.2,No,No,Moderate,Associate,92.0,Low Risk,1
+12.1,68.2,72.9,95.4,8.0,Yes,No,Moderate,Associate,92.3,Low Risk,1
+18.6,59.1,72.0,88.4,8.1,Yes,Yes,High,Associate,99.2,Low Risk,1
+16.3,80.6,77.4,73.6,7.5,Yes,Yes,Moderate,Associate,93.1,Low Risk,1
+16.2,70.0,98.1,75.1,6.9,Yes,No,Low,High School,89.7,Low Risk,1
+14.8,81.0,58.6,70.3,6.1,No,No,Moderate,Bachelor,62.0,Moderate Risk,1
+23.6,62.8,86.0,100.0,4.3,Yes,No,Low,Bachelor,93.3,Low Risk,1
+11.0,72.9,51.4,88.0,7.5,No,No,High,Bachelor,57.5,High Risk,0
+2.0,83.8,78.8,69.7,7.3,Yes,No,Low,Bachelor,62.5,Moderate Risk,1
+20.0,86.4,96.5,86.4,7.8,Yes,No,Low,Associate,93.2,Low Risk,1
+9.7,87.0,82.4,59.8,5.1,Yes,No,Low,Associate,94.4,Low Risk,1
+12.5,66.2,78.2,100.0,7.9,Yes,No,High,High School,83.4,Low Risk,1
+18.5,92.3,68.7,66.1,9.9,Yes,No,Moderate,Associate,98.0,Low Risk,1
+4.0,72.4,76.4,87.0,7.1,Yes,No,Moderate,High School,74.3,Low Risk,1
+5.7,89.6,72.7,97.2,6.9,Yes,No,Moderate,Associate,70.4,Moderate Risk,1
+4.0,81.9,65.8,84.9,7.4,Yes,Yes,Low,Bachelor,91.0,Low Risk,1
+8.0,65.5,72.2,79.7,9.8,No,No,High,High School,50.8,High Risk,0
+14.2,78.2,78.6,78.2,5.6,Yes,No,Low,High School,78.8,Low Risk,1
+14.6,86.4,66.0,77.0,7.3,Yes,Yes,Low,Bachelor,90.7,Low Risk,1
+13.4,89.4,65.5,67.6,5.9,Yes,No,Moderate,Associate,85.9,Low Risk,1
+4.9,80.3,58.3,69.9,6.2,Yes,No,Low,Bachelor,65.9,Moderate Risk,1
+0.4,100.0,81.1,100.0,6.9,Yes,Yes,Low,Graduate,75.3,Low Risk,1
+12.3,94.1,83.1,76.0,8.9,Yes,Yes,High,Graduate,91.8,Low Risk,1
+9.6,78.9,79.0,63.9,9.5,Yes,No,Moderate,Associate,80.6,Low Risk,1
+14.3,91.0,88.5,68.7,7.6,Yes,No,Low,High School,84.8,Low Risk,1
+15.5,100.0,77.1,97.8,6.5,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+12.7,100.0,81.1,90.2,10.0,Yes,No,Moderate,Bachelor,92.1,Low Risk,1
+15.8,67.3,79.9,88.1,6.4,Yes,Yes,Low,Bachelor,95.1,Low Risk,1
+13.1,70.9,74.8,73.4,6.2,Yes,No,Low,Associate,82.9,Low Risk,1
+14.7,99.8,69.1,88.3,4.5,No,No,Moderate,High School,88.3,Low Risk,1
+8.5,69.3,100.0,66.4,9.0,Yes,No,Moderate,High School,87.7,Low Risk,1
+11.1,66.1,70.1,73.3,8.4,Yes,No,High,High School,85.1,Low Risk,1
+13.0,76.2,67.3,95.5,10.0,Yes,No,Moderate,High School,89.3,Low Risk,1
+16.1,87.0,81.6,93.7,5.1,Yes,No,Low,Graduate,98.5,Low Risk,1
+10.0,80.8,79.3,60.3,9.0,Yes,Yes,Moderate,High School,75.3,Low Risk,1
+14.6,74.2,57.7,62.6,7.1,Yes,Yes,Moderate,Bachelor,60.8,Moderate Risk,1
+10.7,73.9,90.6,80.0,8.1,Yes,Yes,Low,Graduate,98.8,Low Risk,1
+11.4,73.5,74.8,100.0,4.7,Yes,No,Moderate,Associate,88.9,Low Risk,1
+16.1,71.4,61.6,43.5,9.1,Yes,No,Low,Associate,83.4,Low Risk,1
+2.0,100.0,91.5,83.0,8.1,Yes,No,High,Bachelor,85.2,Low Risk,1
+5.5,85.6,84.1,53.2,6.9,Yes,Yes,High,High School,93.5,Low Risk,1
+4.6,92.6,59.6,66.6,7.9,Yes,Yes,Moderate,Associate,77.6,Low Risk,1
+0.3,76.1,99.1,71.4,5.9,Yes,No,High,Bachelor,83.1,Low Risk,1
+8.6,79.8,84.6,70.4,6.2,Yes,No,High,Bachelor,88.3,Low Risk,1
+15.7,73.4,75.9,68.4,6.4,Yes,Yes,Low,Bachelor,100.0,Low Risk,1
+10.6,50.2,96.7,78.1,4.4,Yes,Yes,Moderate,Graduate,84.2,Low Risk,1
+13.0,65.5,78.1,68.4,8.2,Yes,Yes,Moderate,Associate,83.0,Low Risk,1
+17.4,60.3,75.6,51.7,8.7,Yes,No,Low,Bachelor,70.8,Moderate Risk,1
+18.6,55.0,67.4,92.0,6.0,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+11.7,67.7,83.6,91.6,7.5,Yes,Yes,Moderate,Bachelor,98.4,Low Risk,1
+18.8,97.9,82.2,93.2,6.6,Yes,No,High,Bachelor,100.0,Low Risk,1
+12.5,81.5,76.2,50.3,7.5,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+7.8,97.5,65.7,83.4,6.1,Yes,No,Moderate,Graduate,89.7,Low Risk,1
+9.0,86.9,77.7,90.2,5.8,Yes,Yes,Moderate,Associate,79.0,Low Risk,1
+4.6,91.4,75.1,59.4,8.5,Yes,No,Low,Bachelor,80.3,Low Risk,1
+7.6,71.2,58.7,78.2,6.9,Yes,No,High,High School,62.4,Moderate Risk,1
+10.2,88.3,56.9,75.9,9.8,Yes,Yes,Low,Bachelor,85.2,Low Risk,1
+16.0,90.7,83.3,100.0,7.1,Yes,Yes,Low,Bachelor,99.2,Low Risk,1
+20.6,75.1,42.2,100.0,5.7,Yes,No,Moderate,Bachelor,80.6,Low Risk,1
+5.1,88.7,78.7,48.0,8.7,Yes,No,Moderate,Associate,69.2,Moderate Risk,1
+14.0,88.8,69.8,100.0,7.9,Yes,Yes,Moderate,Associate,100.0,Low Risk,1
+6.8,75.4,93.0,61.5,8.0,Yes,Yes,Low,Associate,89.9,Low Risk,1
+14.4,68.5,69.6,95.7,8.7,Yes,Yes,Moderate,High School,90.3,Low Risk,1
+11.3,67.8,84.6,95.5,6.1,Yes,No,Low,High School,91.4,Low Risk,1
+2.8,83.0,70.8,60.1,6.8,Yes,No,Low,Graduate,79.7,Low Risk,1
+16.6,85.9,77.5,86.9,6.8,Yes,No,Moderate,High School,95.4,Low Risk,1
+9.0,72.5,85.6,76.1,5.2,Yes,Yes,Low,Graduate,92.8,Low Risk,1
+9.3,82.3,70.0,88.0,6.6,Yes,No,Moderate,High School,84.5,Low Risk,1
+6.7,88.8,89.0,82.2,8.9,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+8.7,89.4,63.1,99.5,7.3,Yes,Yes,Moderate,Bachelor,98.8,Low Risk,1
+14.1,100.0,79.8,79.4,5.1,Yes,Yes,Moderate,Bachelor,98.9,Low Risk,1
+11.1,97.3,88.0,75.0,4.8,Yes,No,Moderate,Bachelor,90.1,Low Risk,1
+13.6,70.0,84.6,97.7,9.3,Yes,No,Low,Bachelor,100.0,Low Risk,1
+13.8,100.0,100.0,88.4,6.9,Yes,No,High,Graduate,98.4,Low Risk,1
+18.6,75.6,66.1,91.2,6.1,Yes,No,Low,Bachelor,92.6,Low Risk,1
+10.3,94.5,58.1,66.0,6.6,Yes,No,Low,High School,81.1,Low Risk,1
+4.6,82.8,63.1,59.2,4.9,Yes,Yes,Moderate,High School,67.3,Moderate Risk,1
+17.3,77.1,84.6,67.8,9.0,Yes,Yes,Low,Bachelor,90.9,Low Risk,1
+10.3,60.3,82.5,66.8,6.4,Yes,Yes,Low,Associate,78.3,Low Risk,1
+17.6,79.9,77.3,92.2,8.9,No,No,Low,Bachelor,84.1,Low Risk,1
+13.9,63.3,61.4,95.6,7.1,Yes,No,Moderate,Bachelor,71.7,Moderate Risk,1
+11.3,93.6,86.0,75.2,9.0,Yes,Yes,Moderate,Associate,93.6,Low Risk,1
+13.7,100.0,60.1,100.0,7.4,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+21.8,72.4,91.1,100.0,8.2,No,No,Moderate,Bachelor,100.0,Low Risk,1
+22.4,85.6,100.0,82.4,8.0,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+12.3,73.3,80.8,63.2,7.9,Yes,No,High,Bachelor,61.3,Moderate Risk,1
+12.8,74.5,83.6,100.0,7.5,Yes,Yes,Moderate,Graduate,100.0,Low Risk,1
+17.4,91.3,69.6,76.9,6.7,Yes,No,High,Bachelor,85.4,Low Risk,1
+7.8,81.5,52.5,80.3,9.7,Yes,No,Moderate,Graduate,87.9,Low Risk,1
+13.7,100.0,68.2,71.9,5.7,Yes,No,Moderate,High School,86.4,Low Risk,1
+11.9,76.2,61.8,62.0,7.0,Yes,No,Moderate,Bachelor,78.6,Low Risk,1
+13.6,94.0,57.2,51.6,7.0,Yes,No,Moderate,Bachelor,81.9,Low Risk,1
+7.8,83.2,98.4,89.4,7.6,Yes,No,Low,Associate,92.5,Low Risk,1
+4.1,91.5,79.5,63.9,6.4,Yes,No,Moderate,High School,91.6,Low Risk,1
+1.6,76.6,80.9,100.0,7.4,Yes,No,Low,Bachelor,83.1,Low Risk,1
+6.4,81.4,72.0,58.5,6.8,Yes,No,Low,Associate,85.5,Low Risk,1
+9.7,80.6,73.8,55.4,4.8,Yes,No,High,Graduate,85.1,Low Risk,1
+10.5,72.0,88.5,87.2,7.0,No,No,Moderate,Associate,86.6,Low Risk,1
+21.7,89.9,75.6,100.0,5.5,Yes,Yes,Moderate,High School,85.3,Low Risk,1
+17.5,89.8,82.9,79.2,4.6,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+7.2,89.1,73.5,88.3,7.2,Yes,No,Moderate,Associate,82.7,Low Risk,1
+13.7,100.0,71.6,44.8,7.7,Yes,No,High,High School,89.4,Low Risk,1
+10.0,99.4,57.7,65.8,7.7,Yes,No,Moderate,Bachelor,76.2,Low Risk,1
+10.6,77.5,50.3,58.7,7.8,Yes,No,Moderate,Associate,64.4,Moderate Risk,1
+12.9,86.5,72.6,43.9,4.3,Yes,No,Moderate,High School,94.4,Low Risk,1
+15.1,74.5,76.7,80.1,5.1,Yes,No,Moderate,Bachelor,79.0,Low Risk,1
+10.3,82.3,59.3,37.6,9.8,Yes,Yes,Moderate,Bachelor,93.6,Low Risk,1
+17.3,74.8,75.6,54.2,5.5,Yes,Yes,High,Bachelor,86.7,Low Risk,1
+6.3,100.0,76.7,68.3,7.9,Yes,No,Moderate,Associate,83.6,Low Risk,1
+12.0,86.4,48.0,63.0,6.0,Yes,Yes,Moderate,High School,77.2,Low Risk,1
+25.0,79.4,64.1,85.1,7.1,Yes,No,Moderate,Graduate,86.6,Low Risk,1
+13.1,96.3,81.3,83.5,6.1,Yes,No,Moderate,Bachelor,94.9,Low Risk,1
+19.2,56.0,81.0,94.1,7.8,Yes,No,High,High School,78.9,Low Risk,1
+12.5,57.8,61.0,91.5,7.2,Yes,Yes,Moderate,Bachelor,81.5,Low Risk,1
+14.9,91.6,78.1,98.5,6.4,Yes,No,Moderate,High School,100.0,Low Risk,1
+11.7,82.7,89.3,78.0,5.5,Yes,Yes,Moderate,Bachelor,96.8,Low Risk,1
+11.1,85.0,86.1,83.5,7.4,Yes,No,Moderate,Bachelor,80.8,Low Risk,1
+8.1,66.1,74.8,87.2,5.3,Yes,Yes,Low,Graduate,90.7,Low Risk,1
+14.2,81.7,69.9,80.5,7.6,Yes,No,Moderate,Graduate,91.4,Low Risk,1
+7.7,100.0,67.8,70.9,10.0,Yes,No,High,High School,80.1,Low Risk,1
+15.3,91.9,82.1,72.0,8.9,No,Yes,Moderate,Bachelor,99.7,Low Risk,1
+17.4,84.0,78.5,63.3,8.0,Yes,Yes,Low,High School,91.1,Low Risk,1
+13.8,76.7,84.2,85.6,6.9,Yes,No,Moderate,Bachelor,82.8,Low Risk,1
+10.6,77.3,77.7,76.3,4.3,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+14.3,56.4,86.6,66.1,5.1,No,Yes,Moderate,High School,74.4,Low Risk,1
+10.5,85.1,77.2,66.1,8.8,Yes,No,Moderate,High School,86.1,Low Risk,1
+16.7,92.1,86.2,56.2,5.9,No,No,Moderate,High School,77.7,Low Risk,1
+2.8,63.1,87.3,95.6,6.0,Yes,No,High,High School,86.5,Low Risk,1
+10.3,74.1,65.5,79.4,6.8,Yes,No,Low,High School,72.7,Moderate Risk,1
+2.0,68.1,52.5,62.5,5.5,Yes,No,Low,Graduate,49.7,High Risk,0
+4.5,70.4,96.1,92.6,5.3,Yes,No,Moderate,Associate,78.7,Low Risk,1
+18.8,82.6,79.3,67.9,6.9,Yes,No,Low,Bachelor,100.0,Low Risk,1
+16.5,57.0,53.7,52.7,5.8,No,No,Moderate,Bachelor,71.7,Moderate Risk,1
+8.4,89.4,66.7,96.4,6.0,Yes,Yes,Moderate,Bachelor,88.0,Low Risk,1
+4.5,91.0,86.0,68.3,5.9,Yes,Yes,Low,Associate,97.2,Low Risk,1
+0.0,79.0,72.4,70.6,7.7,Yes,No,Moderate,Graduate,84.7,Low Risk,1
+9.3,52.2,69.3,78.7,6.7,Yes,Yes,High,Bachelor,75.1,Low Risk,1
+24.1,70.0,94.2,98.6,6.7,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+14.2,96.8,62.4,78.4,7.8,No,Yes,Moderate,Graduate,90.3,Low Risk,1
+9.2,48.7,65.6,56.4,6.8,No,No,Moderate,Bachelor,54.5,High Risk,0
+14.3,77.8,78.7,87.8,6.6,Yes,Yes,Low,Associate,92.2,Low Risk,1
+4.2,67.8,81.1,69.3,7.7,Yes,No,Low,Graduate,82.0,Low Risk,1
+10.5,91.7,82.5,100.0,7.9,Yes,No,Moderate,Associate,81.2,Low Risk,1
+12.5,73.9,87.8,78.0,6.8,Yes,No,Moderate,Bachelor,89.4,Low Risk,1
+11.6,86.8,78.6,37.8,7.1,Yes,Yes,Moderate,High School,81.6,Low Risk,1
+16.0,88.8,82.4,84.4,5.9,Yes,Yes,Low,High School,100.0,Low Risk,1
+13.7,100.0,72.6,100.0,5.8,No,No,High,Associate,66.1,Moderate Risk,1
+15.3,79.6,76.8,100.0,8.1,Yes,Yes,Low,High School,92.5,Low Risk,1
+8.6,86.5,77.4,100.0,7.6,Yes,No,Moderate,Graduate,89.5,Low Risk,1
+16.5,64.2,78.8,59.6,7.6,Yes,Yes,Moderate,High School,96.3,Low Risk,1
+20.1,96.3,86.0,94.4,7.4,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+7.1,72.9,83.2,65.0,7.1,Yes,No,Low,High School,94.1,Low Risk,1
+7.6,75.3,76.6,82.0,8.0,Yes,No,Low,Graduate,91.3,Low Risk,1
+18.7,81.7,65.5,55.1,8.3,Yes,Yes,Moderate,Associate,87.8,Low Risk,1
+11.0,63.2,76.9,66.4,8.3,Yes,No,Moderate,High School,83.1,Low Risk,1
+19.0,84.7,75.6,65.8,6.9,Yes,Yes,Low,High School,88.7,Low Risk,1
+9.8,93.6,78.5,94.2,8.9,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+19.3,85.5,100.0,92.4,7.3,Yes,No,Moderate,Graduate,96.1,Low Risk,1
+12.7,62.9,69.2,83.0,7.9,No,No,Low,Graduate,67.8,Moderate Risk,1
+13.3,80.5,81.5,53.7,7.4,Yes,No,Moderate,Associate,90.6,Low Risk,1
+19.8,90.9,89.9,72.4,7.3,No,Yes,Low,Associate,100.0,Low Risk,1
+10.2,59.5,77.3,64.6,6.0,Yes,No,Moderate,High School,55.7,High Risk,0
+7.3,69.1,100.0,93.7,8.0,Yes,No,Low,Associate,100.0,Low Risk,1
+9.8,92.5,71.1,99.2,10.0,Yes,No,Moderate,Bachelor,95.8,Low Risk,1
+14.3,85.2,80.2,97.0,6.5,Yes,No,Moderate,High School,76.0,Low Risk,1
+4.2,86.9,65.6,64.4,7.1,Yes,No,Moderate,Bachelor,51.2,High Risk,0
+15.2,100.0,71.4,28.7,6.4,Yes,No,Moderate,Graduate,72.4,Moderate Risk,1
+9.3,87.6,79.2,46.2,6.3,Yes,No,High,High School,76.4,Low Risk,1
+17.7,89.9,87.0,100.0,9.2,Yes,No,Moderate,High School,100.0,Low Risk,1
+0.0,100.0,80.1,70.8,6.1,Yes,No,High,High School,81.8,Low Risk,1
+8.1,79.4,92.4,64.5,6.3,Yes,No,Low,High School,77.0,Low Risk,1
+3.6,72.4,74.8,100.0,4.8,Yes,No,Moderate,High School,66.8,Moderate Risk,1
+7.9,87.1,71.7,100.0,5.9,Yes,Yes,Low,Bachelor,85.7,Low Risk,1
+13.2,87.3,100.0,78.4,4.6,Yes,No,Moderate,High School,92.8,Low Risk,1
+11.1,75.7,81.1,72.7,7.9,Yes,Yes,Moderate,Bachelor,94.6,Low Risk,1
+10.7,69.6,66.6,75.6,10.0,Yes,No,High,Graduate,77.3,Low Risk,1
+11.2,100.0,67.0,82.1,6.5,Yes,Yes,Moderate,Graduate,100.0,Low Risk,1
+13.0,85.9,63.7,100.0,4.7,Yes,Yes,Moderate,Bachelor,85.3,Low Risk,1
+7.0,73.2,88.2,85.6,8.3,Yes,No,Low,High School,77.3,Low Risk,1
+15.5,93.0,71.3,91.1,6.0,Yes,No,Low,High School,84.4,Low Risk,1
+15.3,80.7,77.7,99.0,8.8,Yes,No,Moderate,High School,100.0,Low Risk,1
+13.9,79.0,75.2,56.9,6.6,Yes,No,Low,Graduate,83.2,Low Risk,1
+14.8,88.7,85.5,91.6,6.1,No,Yes,Low,Graduate,84.6,Low Risk,1
+13.5,66.5,65.0,72.7,6.8,No,No,High,Associate,76.7,Low Risk,1
+22.2,86.2,62.0,32.7,8.1,Yes,No,High,Associate,100.0,Low Risk,1
+11.6,100.0,78.9,39.7,6.7,Yes,No,Moderate,Associate,87.4,Low Risk,1
+10.5,87.6,83.8,59.7,6.3,Yes,No,Moderate,High School,95.6,Low Risk,1
+8.2,77.5,80.3,87.6,6.7,Yes,Yes,High,Graduate,98.4,Low Risk,1
+6.8,75.9,65.5,80.0,5.2,Yes,No,Low,High School,67.0,Moderate Risk,1
+5.8,77.1,84.8,81.3,7.6,Yes,No,Moderate,Associate,85.9,Low Risk,1
+7.6,79.0,66.3,100.0,4.5,Yes,Yes,Moderate,Associate,72.1,Moderate Risk,1
+11.6,77.5,69.2,55.2,6.4,Yes,No,High,High School,72.7,Moderate Risk,1
+13.7,93.0,63.7,77.5,8.1,Yes,No,High,Associate,81.1,Low Risk,1
+12.3,61.2,92.9,83.5,7.4,No,Yes,Moderate,Graduate,83.2,Low Risk,1
+8.2,92.3,84.2,64.7,7.8,Yes,No,Low,High School,78.4,Low Risk,1
+16.5,77.4,83.9,78.5,6.9,Yes,Yes,Moderate,Bachelor,95.3,Low Risk,1
+15.7,86.5,92.2,49.2,8.6,Yes,Yes,Low,Associate,100.0,Low Risk,1
+11.2,68.5,100.0,100.0,8.3,Yes,No,High,High School,91.8,Low Risk,1
+8.7,97.9,53.8,65.7,7.6,No,Yes,Low,High School,54.8,High Risk,0
+14.7,96.9,66.4,100.0,8.3,Yes,Yes,Low,High School,90.0,Low Risk,1
+12.9,93.5,68.0,77.4,8.1,Yes,No,Moderate,High School,75.3,Low Risk,1
+4.8,63.8,64.9,96.5,6.4,Yes,Yes,Moderate,Associate,81.6,Low Risk,1
+11.7,91.9,62.0,77.0,5.1,Yes,No,High,Bachelor,85.3,Low Risk,1
+13.3,86.9,72.1,77.4,7.6,Yes,No,Low,Bachelor,91.5,Low Risk,1
+7.5,62.7,60.2,67.5,7.8,Yes,Yes,High,Graduate,69.4,Moderate Risk,1
+12.9,81.7,80.4,80.1,8.5,Yes,No,Low,Associate,92.9,Low Risk,1
+4.7,86.4,76.7,83.7,5.7,Yes,Yes,Low,Bachelor,80.6,Low Risk,1
+18.7,88.7,82.3,63.9,5.7,Yes,No,Moderate,Bachelor,83.8,Low Risk,1
+18.2,84.1,82.6,75.7,7.6,Yes,Yes,Low,High School,100.0,Low Risk,1
+10.7,85.5,83.8,67.0,6.9,Yes,No,Moderate,High School,93.7,Low Risk,1
+13.8,99.7,71.1,100.0,4.4,Yes,Yes,Low,Associate,100.0,Low Risk,1
+0.0,96.7,100.0,76.4,7.5,Yes,No,Low,Bachelor,83.5,Low Risk,1
+6.2,47.6,79.0,100.0,4.4,Yes,Yes,Moderate,Associate,89.1,Low Risk,1
+10.5,78.2,51.8,74.5,5.7,Yes,Yes,Low,High School,70.6,Moderate Risk,1
+6.6,80.0,63.0,82.7,8.9,Yes,No,Moderate,Graduate,90.8,Low Risk,1
+15.6,61.0,53.4,54.2,9.6,Yes,No,Moderate,High School,72.1,Moderate Risk,1
+22.0,83.1,76.2,70.0,5.3,Yes,No,Low,Graduate,90.9,Low Risk,1
+6.1,97.0,74.4,81.8,6.5,No,Yes,Moderate,Bachelor,60.1,Moderate Risk,1
+7.8,69.0,69.9,100.0,7.1,Yes,Yes,Moderate,Bachelor,85.4,Low Risk,1
+13.2,86.0,100.0,82.0,9.5,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+20.1,71.0,83.1,100.0,6.3,Yes,No,Low,High School,89.8,Low Risk,1
+5.9,73.9,85.4,89.5,6.3,No,No,High,Bachelor,89.8,Low Risk,1
+13.2,99.7,63.9,100.0,9.2,Yes,No,Moderate,Bachelor,87.9,Low Risk,1
+21.1,75.5,63.0,76.9,6.5,Yes,No,Moderate,Bachelor,85.1,Low Risk,1
+3.7,87.5,76.5,100.0,8.0,Yes,Yes,High,High School,78.7,Low Risk,1
+5.6,59.5,78.2,69.3,4.9,Yes,No,Moderate,High School,65.9,Moderate Risk,1
+9.9,100.0,51.9,64.2,6.8,Yes,No,High,Associate,86.2,Low Risk,1
+9.4,89.2,73.7,56.2,4.7,Yes,Yes,Moderate,Associate,95.8,Low Risk,1
+16.1,79.8,76.2,100.0,5.5,Yes,No,High,Bachelor,84.5,Low Risk,1
+13.2,88.9,73.2,92.8,8.2,Yes,Yes,High,Bachelor,89.7,Low Risk,1
+3.1,65.1,65.4,72.0,6.9,Yes,Yes,High,Bachelor,62.9,Moderate Risk,1
+14.6,96.2,69.0,100.0,6.6,Yes,No,Low,Bachelor,100.0,Low Risk,1
+9.1,78.1,73.7,90.4,6.0,Yes,Yes,Moderate,High School,96.3,Low Risk,1
+18.4,79.6,77.2,100.0,6.7,Yes,No,High,Associate,92.5,Low Risk,1
+8.9,76.1,83.9,50.1,7.4,Yes,Yes,Moderate,Associate,72.7,Moderate Risk,1
+8.8,75.0,90.1,73.2,8.4,Yes,Yes,Moderate,High School,79.4,Low Risk,1
+14.7,90.3,72.2,69.7,3.3,Yes,Yes,High,High School,84.0,Low Risk,1
+15.8,85.1,70.1,42.5,5.8,No,Yes,Low,Associate,79.0,Low Risk,1
+14.2,89.8,81.7,97.1,7.2,Yes,No,Moderate,High School,77.1,Low Risk,1
+3.6,81.9,83.9,73.1,6.9,Yes,Yes,Moderate,Bachelor,84.2,Low Risk,1
+14.7,88.2,70.4,91.3,7.6,Yes,No,Low,High School,100.0,Low Risk,1
+6.8,77.0,86.3,100.0,7.4,Yes,No,Moderate,High School,86.5,Low Risk,1
+13.2,100.0,88.7,71.6,6.6,Yes,No,Low,High School,100.0,Low Risk,1
+4.9,63.2,92.8,70.4,6.3,Yes,Yes,Moderate,Bachelor,90.8,Low Risk,1
+14.2,97.1,99.1,80.1,6.7,Yes,No,High,Bachelor,89.4,Low Risk,1
+8.0,98.4,64.7,95.8,8.6,Yes,No,Moderate,Associate,88.0,Low Risk,1
+5.6,71.8,76.2,67.8,6.0,Yes,No,Moderate,High School,73.7,Moderate Risk,1
+15.6,100.0,76.1,66.6,6.9,Yes,Yes,Low,Graduate,88.6,Low Risk,1
+13.2,93.9,74.7,97.0,7.3,Yes,No,High,Bachelor,85.0,Low Risk,1
+8.9,93.7,67.6,84.8,9.2,Yes,No,High,Bachelor,100.0,Low Risk,1
+19.3,82.3,56.7,41.2,6.6,No,Yes,Low,Associate,64.3,Moderate Risk,1
+9.8,79.4,77.2,55.9,8.3,Yes,Yes,Moderate,Bachelor,98.4,Low Risk,1
+12.2,79.5,66.0,100.0,8.7,Yes,No,Moderate,Graduate,89.4,Low Risk,1
+13.3,86.7,77.1,85.2,6.9,Yes,Yes,Moderate,Associate,94.8,Low Risk,1
+8.9,98.8,65.7,64.3,6.7,Yes,Yes,Moderate,Bachelor,93.1,Low Risk,1
+14.4,84.2,61.7,74.9,6.5,Yes,Yes,Moderate,High School,81.0,Low Risk,1
+9.3,71.1,79.0,78.2,6.6,Yes,No,Moderate,Bachelor,89.7,Low Risk,1
+9.9,91.9,78.0,91.2,8.2,Yes,No,Low,Associate,73.0,Moderate Risk,1
+18.8,93.1,83.5,53.6,7.3,Yes,Yes,Moderate,High School,100.0,Low Risk,1
+6.8,89.9,100.0,62.9,7.3,Yes,No,High,Graduate,68.0,Moderate Risk,1
+0.0,90.9,79.6,82.9,5.4,Yes,No,Low,Graduate,77.7,Low Risk,1
+20.1,78.7,82.3,76.2,5.6,Yes,Yes,Moderate,High School,100.0,Low Risk,1
+24.7,70.9,62.0,88.3,10.0,Yes,No,Low,Graduate,100.0,Low Risk,1
+10.0,71.6,59.3,55.9,6.8,Yes,Yes,High,High School,61.1,Moderate Risk,1
+2.3,62.4,96.6,84.4,5.9,Yes,Yes,Moderate,Associate,73.6,Moderate Risk,1
+10.4,84.8,64.0,97.6,9.0,Yes,No,Moderate,Graduate,86.3,Low Risk,1
+10.6,81.0,62.4,86.8,7.4,Yes,No,Low,High School,82.4,Low Risk,1
+11.1,76.7,75.5,80.5,7.8,Yes,Yes,Moderate,Associate,72.5,Moderate Risk,1
+6.4,46.5,74.8,76.3,6.8,No,No,High,Bachelor,62.5,Moderate Risk,1
+14.9,67.0,64.3,63.0,6.6,Yes,No,Moderate,High School,80.7,Low Risk,1
+14.6,95.5,72.0,76.7,6.8,Yes,Yes,Moderate,Associate,92.5,Low Risk,1
+4.5,74.0,92.0,100.0,5.1,No,No,Moderate,High School,79.7,Low Risk,1
+15.5,86.3,65.5,75.9,6.9,Yes,No,Moderate,Bachelor,91.4,Low Risk,1
+22.3,65.3,57.9,62.0,7.4,Yes,Yes,Moderate,High School,81.4,Low Risk,1
+12.9,99.3,88.3,69.1,9.6,Yes,No,Moderate,High School,80.4,Low Risk,1
+10.3,80.3,82.4,81.6,7.1,Yes,No,Low,Bachelor,89.4,Low Risk,1
+11.3,85.5,67.9,71.3,3.7,Yes,Yes,Moderate,High School,72.4,Moderate Risk,1
+15.1,100.0,55.4,86.7,6.9,Yes,No,High,Associate,81.5,Low Risk,1
+3.3,100.0,66.3,87.4,10.0,Yes,No,High,Bachelor,91.1,Low Risk,1
+12.8,78.3,75.3,94.0,8.2,Yes,No,High,Bachelor,100.0,Low Risk,1
+10.0,74.9,91.2,100.0,5.9,Yes,No,Moderate,High School,89.5,Low Risk,1
+21.2,78.1,62.5,95.9,7.8,Yes,No,Moderate,Graduate,100.0,Low Risk,1
+11.1,88.1,74.9,61.2,6.0,Yes,Yes,Moderate,Bachelor,75.5,Low Risk,1
+20.3,80.7,84.8,61.7,5.1,Yes,No,High,Associate,90.5,Low Risk,1
+6.5,77.3,45.0,76.6,6.5,Yes,No,Moderate,Bachelor,71.9,Moderate Risk,1
+14.9,99.6,89.4,69.9,7.1,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+13.6,80.6,60.6,57.5,4.4,Yes,No,Moderate,Bachelor,72.6,Moderate Risk,1
+7.7,100.0,80.3,70.0,5.4,Yes,Yes,Moderate,Bachelor,88.8,Low Risk,1
+12.9,83.1,79.2,69.5,7.0,Yes,Yes,High,Bachelor,99.8,Low Risk,1
+18.1,100.0,90.1,65.9,6.4,Yes,No,Moderate,Graduate,100.0,Low Risk,1
+10.4,86.3,83.2,72.3,7.6,Yes,Yes,Moderate,Bachelor,84.7,Low Risk,1
+3.5,93.6,45.1,99.2,5.3,No,No,Moderate,Bachelor,90.1,Low Risk,1
+11.9,73.3,65.8,81.6,8.0,Yes,No,Moderate,Bachelor,76.3,Low Risk,1
+7.5,71.8,77.8,100.0,5.3,Yes,Yes,Moderate,Graduate,88.6,Low Risk,1
+10.3,87.5,73.5,81.1,9.3,No,Yes,High,Graduate,88.2,Low Risk,1
+11.6,93.9,82.2,72.8,4.6,Yes,No,Moderate,High School,88.5,Low Risk,1
+3.5,82.5,86.3,78.1,5.5,No,Yes,Moderate,High School,72.9,Moderate Risk,1
+3.9,66.6,83.9,82.6,7.6,Yes,No,Moderate,Bachelor,81.2,Low Risk,1
+14.4,65.7,73.2,85.8,9.3,Yes,No,Moderate,Associate,87.8,Low Risk,1
+9.4,64.9,52.0,100.0,7.4,No,Yes,Moderate,Bachelor,64.2,Moderate Risk,1
+0.0,60.8,70.1,62.8,7.8,Yes,Yes,Low,Bachelor,91.3,Low Risk,1
+15.9,83.3,81.4,93.5,7.0,Yes,No,High,Graduate,93.4,Low Risk,1
+13.4,95.5,61.8,81.7,5.6,Yes,Yes,Moderate,Associate,95.1,Low Risk,1
+8.4,81.8,84.2,49.7,6.3,Yes,No,Moderate,Bachelor,79.5,Low Risk,1
+5.4,54.9,87.8,91.9,5.3,Yes,Yes,Low,High School,75.7,Low Risk,1
+16.2,79.7,77.6,100.0,5.2,Yes,Yes,Moderate,Associate,91.7,Low Risk,1
+13.7,80.0,36.2,62.6,7.6,Yes,No,Moderate,High School,58.7,High Risk,0
+23.9,100.0,59.4,77.8,5.4,Yes,Yes,High,Associate,93.5,Low Risk,1
+14.1,64.5,100.0,46.9,7.4,Yes,Yes,Low,Bachelor,87.2,Low Risk,1
+13.9,77.3,68.9,55.3,5.2,Yes,No,High,Bachelor,88.0,Low Risk,1
+11.2,100.0,50.2,96.9,7.4,Yes,No,Moderate,Bachelor,78.1,Low Risk,1
+16.1,87.4,92.1,69.6,6.3,Yes,Yes,Moderate,Associate,93.4,Low Risk,1
+15.1,88.8,76.2,58.0,9.0,Yes,Yes,Low,High School,83.7,Low Risk,1
+18.3,83.4,90.4,82.1,7.5,Yes,No,Moderate,High School,100.0,Low Risk,1
+9.4,86.0,79.6,68.6,8.7,Yes,No,High,Graduate,80.4,Low Risk,1
+9.8,91.3,82.0,69.5,5.9,Yes,No,Moderate,Graduate,94.4,Low Risk,1
+9.6,72.3,80.7,91.3,7.1,Yes,No,Moderate,Associate,96.1,Low Risk,1
+16.0,92.5,85.1,57.1,5.6,Yes,No,Moderate,High School,87.9,Low Risk,1
+19.5,65.5,100.0,61.7,6.4,No,No,High,Associate,69.4,Moderate Risk,1
+9.7,85.9,88.6,80.8,6.6,No,Yes,Moderate,Bachelor,74.4,Low Risk,1
+9.9,84.1,55.5,95.4,6.0,Yes,No,Moderate,Associate,89.2,Low Risk,1
+13.6,74.6,81.8,100.0,5.3,No,No,Low,High School,66.5,Moderate Risk,1
+10.8,81.7,90.8,66.0,5.0,Yes,No,High,Associate,86.6,Low Risk,1
+16.8,74.5,91.6,94.9,3.7,Yes,No,Moderate,High School,92.2,Low Risk,1
+0.7,69.1,70.5,63.9,5.5,Yes,Yes,Low,Associate,73.1,Moderate Risk,1
+7.9,77.8,91.1,100.0,7.9,Yes,No,High,High School,93.2,Low Risk,1
+8.1,68.8,88.1,57.6,4.8,Yes,No,Low,Bachelor,68.9,Moderate Risk,1
+0.4,85.9,100.0,100.0,5.1,Yes,No,Low,Associate,76.7,Low Risk,1
+7.2,68.2,66.2,66.2,9.5,Yes,No,Moderate,High School,83.9,Low Risk,1
+7.4,90.5,69.4,100.0,6.1,Yes,No,Moderate,Bachelor,82.2,Low Risk,1
+11.0,67.8,72.0,88.6,7.4,No,Yes,Low,Associate,52.4,High Risk,0
+17.6,75.2,69.6,59.7,7.9,Yes,No,Moderate,Bachelor,94.3,Low Risk,1
+10.8,74.5,64.4,68.6,7.9,Yes,No,Moderate,Graduate,74.1,Low Risk,1
+6.8,97.9,40.1,92.1,4.9,Yes,No,Moderate,High School,77.7,Low Risk,1
+11.7,86.0,70.3,96.9,6.7,Yes,No,Low,Graduate,100.0,Low Risk,1
+17.2,79.5,80.8,76.7,4.7,Yes,No,Moderate,Bachelor,90.8,Low Risk,1
+7.1,88.0,69.6,78.8,10.0,Yes,No,High,Bachelor,95.5,Low Risk,1
+7.4,56.7,100.0,91.7,4.8,Yes,No,Low,Associate,83.5,Low Risk,1
+14.8,81.5,76.2,80.4,5.5,Yes,Yes,Low,Associate,100.0,Low Risk,1
+10.9,100.0,92.8,54.7,5.5,Yes,No,Low,High School,77.0,Low Risk,1
+15.2,83.6,79.4,63.4,4.9,Yes,No,Moderate,Graduate,88.4,Low Risk,1
+11.9,82.8,86.7,82.2,8.9,Yes,No,Low,Bachelor,100.0,Low Risk,1
+15.5,88.6,79.6,99.9,10.0,Yes,No,Moderate,Associate,100.0,Low Risk,1
+6.8,92.7,93.8,100.0,6.3,Yes,Yes,High,Bachelor,100.0,Low Risk,1
+11.9,58.0,76.7,92.0,5.2,Yes,No,Low,High School,74.2,Low Risk,1
+10.9,61.8,82.4,83.2,3.9,Yes,No,Moderate,High School,96.9,Low Risk,1
+5.9,84.5,80.8,91.5,6.7,Yes,No,Low,Bachelor,100.0,Low Risk,1
+4.2,73.4,72.3,66.0,6.6,Yes,Yes,Low,Associate,79.0,Low Risk,1
+15.4,97.7,81.3,75.2,6.1,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+10.2,78.2,100.0,63.2,7.3,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+6.9,58.8,72.5,55.5,7.6,No,No,High,Bachelor,52.2,High Risk,0
+11.5,66.8,81.5,84.0,7.5,Yes,No,Moderate,Bachelor,76.9,Low Risk,1
+17.6,49.0,92.4,81.3,6.6,Yes,Yes,Low,High School,100.0,Low Risk,1
+0.6,79.2,90.8,90.4,5.5,Yes,No,Moderate,Bachelor,85.9,Low Risk,1
+4.5,79.7,76.2,87.8,7.9,Yes,No,Low,Bachelor,81.5,Low Risk,1
+7.4,76.9,45.0,82.4,7.0,Yes,No,High,High School,69.0,Moderate Risk,1
+19.3,94.9,82.7,88.0,8.2,Yes,Yes,Moderate,High School,83.6,Low Risk,1
+13.4,96.4,47.1,77.2,8.1,Yes,No,Moderate,High School,81.7,Low Risk,1
+15.8,80.0,95.1,85.4,5.0,Yes,Yes,Moderate,High School,90.0,Low Risk,1
+6.3,56.4,78.2,64.9,5.0,Yes,No,Moderate,Associate,79.9,Low Risk,1
+6.4,89.4,89.0,84.7,5.9,Yes,No,Moderate,High School,95.9,Low Risk,1
+14.2,88.7,64.3,90.0,5.5,Yes,Yes,Low,Bachelor,95.5,Low Risk,1
+12.3,85.7,55.8,65.9,8.1,Yes,No,Low,High School,82.1,Low Risk,1
+14.7,93.8,79.4,78.9,7.5,Yes,No,Low,High School,78.1,Low Risk,1
+11.1,68.0,75.6,66.8,8.5,Yes,No,Moderate,High School,87.6,Low Risk,1
+13.4,100.0,69.6,68.5,7.6,Yes,Yes,Moderate,High School,98.3,Low Risk,1
+12.8,70.5,77.1,57.8,7.3,No,Yes,Low,Graduate,89.0,Low Risk,1
+15.9,91.0,100.0,100.0,8.7,Yes,No,Moderate,High School,100.0,Low Risk,1
+16.0,61.8,86.8,97.2,7.7,Yes,Yes,Moderate,High School,80.9,Low Risk,1
+3.9,70.8,89.6,87.7,7.1,Yes,No,Low,High School,77.3,Low Risk,1
+0.8,100.0,87.0,100.0,9.1,Yes,Yes,High,Associate,87.4,Low Risk,1
+17.0,78.9,95.2,74.6,7.2,Yes,Yes,Moderate,Bachelor,100.0,Low Risk,1
+17.9,92.1,73.5,100.0,6.6,Yes,No,Moderate,Bachelor,99.4,Low Risk,1
+6.9,84.8,49.3,73.9,5.8,Yes,Yes,Moderate,Associate,74.3,Low Risk,1
+2.7,80.7,73.5,82.6,8.0,Yes,No,Moderate,Bachelor,91.9,Low Risk,1
+12.5,98.4,86.6,70.8,8.7,Yes,Yes,High,Associate,87.7,Low Risk,1
+16.7,79.2,63.4,84.7,6.9,Yes,No,Moderate,Bachelor,80.2,Low Risk,1
+21.0,60.6,73.7,93.0,8.8,Yes,No,Moderate,Bachelor,87.2,Low Risk,1
+14.6,72.4,67.0,75.9,4.2,Yes,No,High,High School,72.1,Moderate Risk,1
+10.1,88.6,95.5,100.0,6.9,Yes,No,High,Bachelor,85.3,Low Risk,1
+7.5,86.7,85.7,82.3,6.9,Yes,No,High,Bachelor,86.9,Low Risk,1
+12.1,63.2,84.5,82.9,6.0,Yes,No,Low,Associate,81.7,Low Risk,1
+10.5,73.3,84.1,61.6,10.0,Yes,Yes,Low,Graduate,85.7,Low Risk,1
+6.9,75.0,75.5,85.5,6.9,Yes,No,Moderate,Graduate,93.1,Low Risk,1
+22.2,77.6,78.6,75.6,6.4,Yes,Yes,Moderate,High School,96.2,Low Risk,1
+20.9,65.5,60.6,67.1,7.0,Yes,No,Moderate,Bachelor,95.4,Low Risk,1
+17.7,74.5,47.6,64.0,4.2,Yes,Yes,Moderate,Bachelor,77.9,Low Risk,1
+7.4,73.3,78.0,100.0,5.9,Yes,No,Moderate,Associate,84.3,Low Risk,1
+16.3,91.3,80.2,73.3,8.4,Yes,No,Moderate,Associate,91.4,Low Risk,1
+15.2,91.7,91.7,51.8,6.1,Yes,No,Moderate,Graduate,94.2,Low Risk,1
+14.2,80.3,96.4,65.4,5.8,Yes,No,Moderate,Bachelor,99.5,Low Risk,1
+18.2,77.3,96.4,77.1,8.8,Yes,Yes,Moderate,Associate,100.0,Low Risk,1
+15.2,83.7,63.0,87.8,8.9,No,Yes,Moderate,High School,89.2,Low Risk,1
+15.7,72.2,71.4,88.0,7.7,Yes,No,Moderate,Associate,82.6,Low Risk,1
+15.2,68.2,82.2,90.2,6.4,Yes,No,Moderate,Graduate,99.6,Low Risk,1
+13.7,70.7,100.0,66.4,6.7,Yes,Yes,Moderate,Bachelor,91.3,Low Risk,1
+3.1,74.4,95.2,84.1,5.9,Yes,No,Moderate,High School,89.9,Low Risk,1
+12.4,68.0,90.6,62.2,5.6,Yes,No,Low,Graduate,85.2,Low Risk,1
+9.2,83.9,71.0,66.8,5.5,No,Yes,Moderate,Bachelor,89.5,Low Risk,1
+5.6,90.8,64.5,61.5,6.1,Yes,No,Moderate,Bachelor,67.5,Moderate Risk,1
+20.4,63.0,86.3,56.6,5.6,Yes,Yes,Moderate,High School,76.1,Low Risk,1
+20.6,82.3,61.7,97.2,4.8,Yes,Yes,Moderate,Bachelor,90.0,Low Risk,1
+18.8,79.4,72.9,90.4,7.3,Yes,No,High,High School,77.6,Low Risk,1
+13.3,86.1,74.5,95.6,7.3,Yes,Yes,Low,Associate,82.1,Low Risk,1
+18.8,81.8,96.7,78.7,9.4,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+12.1,64.6,71.4,92.0,6.1,Yes,No,High,Graduate,82.6,Low Risk,1
+13.0,66.9,44.3,46.3,7.4,Yes,No,High,Associate,62.3,Moderate Risk,1
+6.5,82.4,82.6,93.5,7.4,Yes,No,Moderate,Graduate,87.7,Low Risk,1
+14.0,94.3,66.9,81.2,6.6,Yes,No,Moderate,Graduate,86.7,Low Risk,1
+12.3,55.4,76.6,89.3,8.0,Yes,No,High,High School,95.5,Low Risk,1
+5.5,86.1,74.9,84.8,8.1,Yes,No,Moderate,High School,77.8,Low Risk,1
+11.7,96.3,72.4,60.2,7.5,Yes,No,Low,Bachelor,75.1,Low Risk,1
+11.6,80.2,86.3,51.0,6.6,Yes,No,Low,Bachelor,91.4,Low Risk,1
+21.0,88.6,56.1,65.2,6.5,Yes,Yes,Moderate,Associate,89.1,Low Risk,1
+16.5,73.6,69.3,88.2,5.1,Yes,No,Moderate,Bachelor,100.0,Low Risk,1
+12.1,80.6,84.9,90.4,5.9,Yes,No,Low,Bachelor,85.6,Low Risk,1
+13.2,62.5,68.0,53.4,6.1,Yes,No,Moderate,Bachelor,84.6,Low Risk,1
+12.2,53.9,55.1,60.3,5.4,Yes,No,Moderate,Bachelor,79.7,Low Risk,1
+11.0,93.3,84.7,65.0,7.6,Yes,No,Moderate,High School,84.9,Low Risk,1
+6.6,70.2,90.6,71.6,8.7,Yes,Yes,High,High School,78.8,Low Risk,1
+11.2,76.5,75.4,53.5,5.7,Yes,No,Moderate,High School,84.2,Low Risk,1
+8.3,65.4,50.5,52.4,7.4,Yes,No,High,Graduate,73.0,Moderate Risk,1
+5.7,65.1,85.2,63.2,5.6,Yes,Yes,High,Graduate,66.5,Moderate Risk,1
+14.6,79.9,54.4,79.6,6.6,Yes,Yes,Moderate,Bachelor,77.0,Low Risk,1
+14.0,73.2,80.0,56.7,6.0,Yes,Yes,Moderate,High School,62.3,Moderate Risk,1
+3.1,86.5,64.5,75.9,7.8,Yes,No,Low,Bachelor,83.4,Low Risk,1
+11.4,87.4,60.9,97.1,6.0,No,No,High,High School,69.7,Moderate Risk,1
+17.0,85.9,70.3,54.6,8.4,Yes,No,Moderate,Associate,87.7,Low Risk,1
+17.3,84.9,73.6,74.3,6.7,Yes,Yes,Moderate,High School,77.9,Low Risk,1
+17.1,100.0,67.6,96.4,6.1,Yes,No,High,Bachelor,84.4,Low Risk,1
+12.2,69.2,83.7,70.5,5.2,Yes,No,Low,High School,75.2,Low Risk,1
